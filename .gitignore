@@ -1,0 +1,27 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Environment secrets (never push .env!)
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Node & React build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Uploaded user media (local dev)
+backend/uploads/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

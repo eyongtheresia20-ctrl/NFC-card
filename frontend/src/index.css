@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+}
+
+.matte-card-dark {
+  background: radial-gradient(circle at 20% 20%, #27272a 0%, #111113 55%, #070709 100%);
+  box-shadow:
+    0 24px 50px -12px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.matte-card-light {
+  background: linear-gradient(145deg, #ffffff 0%, #f4f4f5 60%, #e4e4e7 100%);
+  box-shadow:
+    0 24px 50px -12px rgba(24, 24, 27, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
